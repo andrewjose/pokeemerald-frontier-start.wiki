@@ -1,0 +1,1 @@
+Battle Frontier Start is an unofficial fan project. Pokémon is © Nintendo, Creatures Inc. and GAME FREAK inc. No ROM data is included. · [Report a bug](https://github.com/andrewjose/pokeemerald-frontier-start/issues) · Docs describe v1.46.
